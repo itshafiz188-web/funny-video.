@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Funny Video 😂</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: black;
+      color: white;
+      text-align: center;
+      font-family: Arial;
+      padding-top: 50px;
+    }
+    .loader {
+      font-size: 22px;
+      animation: blink 1s infinite;
+    }
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+<h1>😂 Funny Video Loading…</h1>
+<p class="loader">Please wait 5 seconds…</p>
+
+<script>
+  setTimeout(() => {
+    document.body.innerHTML = `
+      <h1>😜 PRANK HO GAYA!</h1>
+      <p>Video nahi hai 😆</p>
+      <p>Smile karo 😁</p>
+    `;
+  }, 5000);
+</script>
+
+</body>
+</html>
